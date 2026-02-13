@@ -118,10 +118,6 @@ class LinkedList:
     self.length -= 1
     return node.value
 
-
-
-
-
 linked_list = LinkedList()
 linked_list.push_front(5)
 linked_list.push_back(10)
